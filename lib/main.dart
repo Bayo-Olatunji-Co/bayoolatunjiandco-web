@@ -1,4 +1,3 @@
-import 'package:flutter/material.dart';
-import 'app.dart';
+import 'main_public.dart' as public_site;
 
-void main() => runApp(const App());
+void main() => public_site.main();
